@@ -1,0 +1,2 @@
+# server
+Goats minecraft
